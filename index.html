@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="shortcut icon" href="./book.jpg" type="image/x-icon">
+    <style>
+    html{
+        scroll-behavior: smooth;
+    }
+    body {
+        background-color: #F5E6FF;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 20px;
+    }
+    nav{
+        background-color : #4B0082;
+        padding : 5px;
+        position: sticky;
+        top: 0;
+        z-index: 1000; 
+    }
+    nav ul {
+        list-style-type: none;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+    }
+    nav ul li {
+        margin-right: 100px;
+    }
+    nav ul li a {
+        text-decoration: none;
+        color: #ffffff;
+        font-weight: bold;
+        font-size: 20px;
+    }
+    nav ul li a:hover {
+        text-decoration: underline;
+        color: #000000;
+    }
+    .photo1 img {
+        width: 500px;
+        height: auto;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #4B0082;
+    }
+    .Home {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: 20px;
+    }
+    .Home-text {
+        max-width: 50%;
+        text-align: left;
+    }
+    .About h2{
+        color: #4B0082;
+    }
+    .About{
+        padding-top: 100px;
+    }
+    .Skills h2{
+        padding-top: 100px;
+        color: #4B0082;
+    }
+    .skills-container{
+        display: flex;
+        gap: 50px;
+    }
+    .skill1 a, .skill2 a{
+        background-color: #7d39ae;
+        padding: 20px;
+        border-radius: 10px;
+        text-align: center;
+        width: 200px;
+        color: #ffffff;
+        display: block;
+        text-decoration: none;
+    }
+    .skill1 a:hover, .skill2 a:hover{
+    transform: scale(1.05);
+    background-color: #430085;
+    }
+    .Contact h2{
+        padding-top: 100px;
+        color: #4B0082;
+    }
+</style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#About">About</a></li>
+            <li><a href="#Skills">Skills</a></li>
+            <li><a href="#Contact">Contact</a></li>
+        </ul>
+    </nav>
+    <section id="Home" class="Home">
+        <div class="Home-text">
+            <h1>Hi! <br>I'm Awurabena.</h1>
+            <p>I'm a student studying Computer Science at KNUST.</p>
+        </div>
+        <div class="photo1">
+            <img src="images/me.jpg" alt="My Photo" />
+        </div>
+    </section>
+    <section id="About" class="About">
+        <h2>About Me</h2> 
+        <p>I chose Computer Science because I enjoy learning about technology and how it works.</p>
+        <p>I'm a software developer and a UI/UX designer.</p>
+        <p>I love coding and solving problems with technology. I'm currently exploring how Artificial Intelligence can enhance user experiences. Outside of tech, I enjoy reading, journaling and researching on various things I come across that spark my interest.</p>
+    </section>
+    <section id="Skills" class="Skills">
+        <h2>Skills</h2>
+        <div class="skills-container">
+            <div class="skill1">
+                <a href="https://github.com/awurarko" target="_blank"><h4>Web Developer</h4></a>
+            </div>
+            <div class="skill2">
+                <a href="https://www.figma.com/proto/vIkbKrdMySXYHyDKhcioZg/Clipnest-project" target="_blank"><h4>UI/UX Designer</h4></a>
+        </div>
+    </section>
+    <section id ="Contact" class="Contact">
+        <h2>Contact Me</h2>
+        <p>Email: awuraaffainie@gmail.com</p>
+        <p>Phone: +233 5555 62633</p>
+    </section>
+    <script src ="index.js"></script>
+</body>
+</html>
+
+
